@@ -7,9 +7,9 @@ Graph Neural Networks(GNN)와 Pairwise Ranking Loss를 결합하여 데이터 �
 ## 📂 디렉토리 구조 (Directory Structure)
 코드를 실행하기 위해 아래와 같은 파일 구조가 필요합니다.
 
-```text
+
 .
-├── 2020170851_final_33.py      # [Main Code] 학습 및 추론 메인 코드 (제출 파일)
+├── 2020170851_final.py      # [Main Code] 학습 및 추론 메인 코드 (제출 파일)
 ├── taxonomy_keywords.json      # [Resource] TeleClass를 통해 확장된 키워드 캐시 파일 (제공됨)
 ├── Amazon_products/            # [Data] 데이터셋 폴더
 │   ├── train_corpus.txt
@@ -18,7 +18,7 @@ Graph Neural Networks(GNN)와 Pairwise Ranking Loss를 결합하여 데이터 �
 │   ├── class_hierarchy.txt
 │   └── class_related_keywords.txt
 └── README.md
-'''
+
 
 ## ⚠️ [중요] 재현성 및 캐시 데이터 안내 (Important Notice)
 
