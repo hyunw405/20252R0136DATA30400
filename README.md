@@ -25,7 +25,7 @@ Graph Neural Networks(GNN)와 Pairwise Ranking Loss를 결합하여 데이터 �
 본 코드는 `taxonomy_keywords.json`을 제외한 임베딩 캐시(.npy)와 추가 LLM 라벨링 결과를 포함하고 있지 않으며, 실행 시 자동으로 재생성합니다.
 
 * **제공 파일 (`taxonomy_keywords.json`):**
-  GPT-4o를 이용해 생성한 분류 체계 확장(Taxonomy Enrichment) 결과는 **동봉된 파일**을 그대로 로드하여 사용합니다. (시간 절약 및 일관성 유지)
+  GPT-4o를 이용해 생성한 분류 체계 확장(Taxonomy Enrichment) 결과는 **해당 파일**을 그대로 로드하여 사용합니다. (시간 절약 및 일관성 유지)
 
 * **자동 재생성 (Embeddings & Fallback Labeling):**
   임베딩 캐시 파일과 Zero-label 데이터에 대한 LLM 라벨링 결과는 파일 용량 및 환경 호환성 문제로 인해 포함하지 않았습니다.
@@ -39,8 +39,5 @@ Graph Neural Networks(GNN)와 Pairwise Ranking Loss를 결합하여 데이터 �
 ## 🚀 실행 방법 (How to Run)
 
 ### 1. 환경 설정 및 라이브러리 설치
-Python 3.8+ 환경에서 아래의 필수 라이브러리가 설치되어 있어야 합니다.
-
-```bash
-pip install torch transformers numpy scipy openai tqdm
+Jupyter notebook 내에 명시
 
